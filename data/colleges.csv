@@ -1,0 +1,8 @@
+id,name,city,state,country,ranking,tuition,website,description
+1,Indian Institute of Technology Delhi,New Delhi,Delhi,India,1,200000,https://home.iitd.ac.in,Leading engineering institute known for research and innovation.
+2,Indian Institute of Technology Bombay,Mumbai,Maharashtra,India,2,210000,https://www.iitb.ac.in,Top engineering college with strong industry connections and research output.
+3,Indian Institute of Science Bengaluru,Bengaluru,Karnataka,India,3,220000,https://iisc.ac.in,Premier institute for advanced scientific research and postgraduate studies.
+4,National Institute of Technology Trichy,Tiruchirappalli,Tamil Nadu,India,10,150000,https://www.nitt.edu,Renowned NIT with strong placements and engineering programs.
+5,Delhi University,New Delhi,Delhi,India,25,60000,https://www.du.ac.in,Large public university with diverse programs and strong academics.
+6,Stanford University,Stanford,California,USA,2,55000,https://www.stanford.edu,World-class private research university known for entrepreneurship and innovation.
+7,Massachusetts Institute of Technology,Cambridge,Massachusetts,USA,1,56000,https://www.mit.edu,Prestigious institute with cutting-edge research and engineering programs.
